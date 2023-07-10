@@ -7,10 +7,14 @@ Here you will find a short description of the blockly based UI for [iCOMpadre](h
   * [First steps with blockly](https://www.youtube.com/watch?v=lPVJjQbEeN0)
 
 * iCOMPadre specific blocks
-  * Event Blocks
-  * Action Blocks
-  * Property Blocks
-
+  * [[Event Blocks]]
+  * [[Action Blocks]]
+  * [[Property Blocks]]
 
 ## Radio specific blocks
 * [[Blocks for IC-705]]
+
+## Recipies
+
+If you have a cool solution that you want to share, please do so, by pasting it onto pastebin with the hashtag `#icompadre`.
+The title should give a hint what the solution is about.
