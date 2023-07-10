@@ -1,6 +1,6 @@
 Welcome to the iCOMpadre-studio wiki!
 
-Here you will find a short description of the blockly based UI for iCOMpadre.
+Here you will find a short description of the blockly based UI for [iCOMpadre](https://www.tindie.com/products/bytebang/icompadre/) - available on tindie.
 
 ## General Blocks
 * Blockly related videos
